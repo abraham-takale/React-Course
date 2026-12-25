@@ -11,10 +11,22 @@
     <script src="react-basics.js"></script>
     <script src="https://unpkg.com/supersimpledev/babel.js"></script>
     <script type="text/babel">
-      const div=<div>
-        <button>hello</button>
-        <p>paragraph text</p>
+      const div = (
+        <div>
+          <button>REACT</button>
+          <button>DIV</button>
+          <h1>JSX</h1>
+          <h3>
+            CONNECT ALL HTML ELEMENT IN ONE DIV BY JSX AND JS THAT IS ABOUT
+            REACT<br/>
+           JSX allows us to write HTML directly in JavaScript. JSX is a shortcut
+      compared to DOM manipulation. JSX is inhanced vertion of js JSX is
+      more usable in React. However, browsers don't understand JSX directly.
+      Babel translates JSX into JavaScript. [to do that we need to BABEL
+      external library]
+          </h3>
         </div>
+      );
       const container = document.querySelector(".js-container");
       ReactDOM.createRoot(container).render(div);
     </script>
