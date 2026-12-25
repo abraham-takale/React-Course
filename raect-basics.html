@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
     <title>React Basics</title>
@@ -8,12 +8,11 @@
 
     <script src="https://unpkg.com/supersimpledev/react.js"></script>
     <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
-
+    <script src="react-basics.js"></script>
     <script src="https://unpkg.com/supersimpledev/babel.js"></script>
     <script type="text/babel">
-      const button = <button>Good job!</button>;
-
-      const container = document.querySelector('.js-container');
+      const button = <button>hello</button>;
+      const container = document.querySelector(".js-container");
       ReactDOM.createRoot(container).render(button);
     </script>
   </body>
